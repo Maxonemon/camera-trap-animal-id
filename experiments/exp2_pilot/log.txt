@@ -1,0 +1,11 @@
+
+===== Step 1: MegaDetector on full-size photos | 770 photos | 7 chunks of 110 =====
+chunk test_000: 110/110 downloaded (2 s) | detection 304 s | with a box >= 0.2: 84.5%
+chunk test_001: 110/110 downloaded (2 s) | detection 326 s | with a box >= 0.2: 93.6%
+chunk test_002: 110/110 downloaded (2 s) | detection 292 s | with a box >= 0.2: 86.4%
+chunk test_003: 110/110 downloaded (2 s) | detection 297 s | with a box >= 0.2: 89.1%
+chunk test_004: 110/110 downloaded (2 s) | detection 303 s | with a box >= 0.2: 89.1%
+chunk val_000: 110/110 downloaded (2 s) | detection 198 s | with a box >= 0.2: 91.8%
+chunk val_001: 110/110 downloaded (2 s) | detection 202 s | with a box >= 0.2: 82.7%
+full-photo model: /tmp/cap/dashboard/model.onnx (ONNX)
+full-photo model: /tmp/cap/dashboard/model.onnx (ONNX)

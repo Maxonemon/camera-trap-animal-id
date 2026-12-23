@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+speciesnet
+numpy
+pandas
+pillow
+requests
+matplotlib

@@ -1,0 +1,11 @@
+torch
+torchvision
+numpy
+pandas
+pillow
+requests
+matplotlib
+onnx
+onnxscript
+onnxruntime
+streamlit

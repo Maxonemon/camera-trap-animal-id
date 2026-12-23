@@ -1,0 +1,5 @@
+name,url,description
+labels,https://storage.googleapis.com/public-datasets-lila/snapshotserengeti-v-2-0/SnapshotSerengeti_S1-11_v2_1.csv.zip,"Snapshot Serengeti v2.1 label files (annotations + image paths), LILA BC, licence CDLA-Permissive-1.0. code.py downloads it."
+split,https://storage.googleapis.com/public-datasets-lila/snapshotserengeti-v-2-0/SnapshotSerengetiSplits_v0.json,"Official camera split (the 46 'val' cameras are our test set). code.py downloads it."
+photos,https://storage.googleapis.com/public-datasets-lila/snapshotserengeti-unzipped/,"Base address of the photos. code.py downloads only the 59,999 photos it chooses (and makes them small)."
+info,https://lila.science/datasets/snapshot-serengeti,"Dataset page."

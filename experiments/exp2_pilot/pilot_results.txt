@@ -1,0 +1,36 @@
+A: macroF1 0.767 [0.731-0.799] acc 0.762 animals_found 0.912 empty P/R 0.51/0.90 day 0.761 night 0.763
+   recall {'buffalo': 0.72, 'elephant': 0.78, 'empty': 0.9, 'gazellegrants': 0.82, 'gazellethomsons': 0.64, 'giraffe': 0.78, 'hartebeest': 0.8, 'impala': 0.76, 'warthog': 0.64, 'wildebeest': 0.82, 'zebra': 0.72}
+C1: macroF1 0.777 [0.738-0.811] acc 0.775 animals_found 0.996 empty P/R 0.95/0.82 day 0.780 night 0.754
+   recall {'buffalo': 0.74, 'elephant': 0.78, 'empty': 0.82, 'gazellegrants': 0.84, 'gazellethomsons': 0.64, 'giraffe': 0.84, 'hartebeest': 0.8, 'impala': 0.76, 'warthog': 0.74, 'wildebeest': 0.82, 'zebra': 0.74}
+D1: macroF1 0.854 [0.828-0.879] acc 0.795 animals_found 0.970 empty P/R 0.76/0.96 day 0.807 night 0.746
+   recall {'buffalo': 0.82, 'elephant': 0.86, 'empty': 0.96, 'gazellegrants': 0.56, 'gazellethomsons': 0.8, 'giraffe': 0.9, 'hartebeest': 0.86, 'impala': 0.52, 'warthog': 0.7, 'wildebeest': 0.92, 'zebra': 0.84}
+D2: macroF1 0.872 [0.847-0.901] acc 0.871 animals_found 0.970 empty P/R 0.76/0.96 day 0.876 night 0.851
+   recall {'buffalo': 0.88, 'elephant': 0.94, 'empty': 0.96, 'gazellegrants': 0.64, 'gazellethomsons': 0.88, 'giraffe': 0.96, 'hartebeest': 0.96, 'impala': 0.78, 'warthog': 0.76, 'wildebeest': 0.94, 'zebra': 0.88}
+C1-A: +0.009 95% [-0.008, +0.023]
+D2-A: +0.105 95% [+0.064, +0.150]
+D1-A: +0.089 95% [+0.050, +0.122]
+C1 threshold chosen on val: 0.05 val f1 per t {0.05: np.float64(0.734), 0.1: np.float64(0.722), 0.15: np.float64(0.73), 0.2: np.float64(0.733), 0.25: np.float64(0.728), 0.3: np.float64(0.724), 0.4: np.float64(0.711), 0.5: np.float64(0.691), 0.6: np.float64(0.67)}
+val 0.1 animals found 0.970 empties kept 0.750
+val 0.2 animals found 0.955 empties kept 0.950
+val 0.3 animals found 0.940 empties kept 0.950
+val 0.5 animals found 0.890 empties kept 1.000
+test 0.1 animals found 0.988 empties kept 0.900
+test 0.2 animals found 0.966 empties kept 0.920
+test 0.3 animals found 0.934 empties kept 0.960
+test 0.5 animals found 0.846 empties kept 0.960
+D1 outside: {'bovidae family': 30, 'mammal': 18, 'no cv result': 17, 'animal': 11, 'artiodactyla order': 3, 'domestic cattle': 1, 'common eland': 1, 'cercopithecidae family': 1}
+n test 550 night 114 n val 220
+col_0           False       True       
+col_1           False True  False True 
+label                                  
+buffalo            13     1     0    36
+elephant           11     0     0    39
+empty               3     2     6    39
+gazellegrants       8     1     0    41
+gazellethomsons    18     0     0    32
+giraffe             8     3     0    39
+hartebeest         10     0     0    40
+impala             12     0     0    38
+warthog            13     5     0    32
+wildebeest          9     0     0    41
+zebra              13     1     0    36

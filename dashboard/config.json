@@ -1,0 +1,28 @@
+{
+ "model": "M2_resnet50",
+ "classes": [
+  "buffalo",
+  "elephant",
+  "empty",
+  "gazellegrants",
+  "gazellethomsons",
+  "giraffe",
+  "hartebeest",
+  "impala",
+  "warthog",
+  "wildebeest",
+  "zebra"
+ ],
+ "threshold": 0.9343804717063904,
+ "banner": 22,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ]
+}
